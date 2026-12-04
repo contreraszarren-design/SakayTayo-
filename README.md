@@ -93,15 +93,18 @@ These are the concepts the Java version of the project is designed to demonstrat
 | Driver dashboard | `screenshots/driver-dashboard.png` |
 
 ## Known Limitations
-
-- No real-time GPS tracking or live map.
-- No online payment. The app only shows the fare to share, and riders pay the driver in person.
-- The fare is an estimate from a fixed distance table, not from live traffic, fuel prices, or tolls.
-- Only Lipa, San Jose, and Batangas City are covered.
-- No in-app chat or notifications.
-- No student profile management. Users cannot edit their personal information or transportation preferences after signing up.
-- Driver license and student ID checks are not automatic, and there is no admin page for approving drivers.
-- Data is stored locally on one device, not in a shared online database.
+- The application does not provide real-time GPS tracking or a live map showing a vehicle's location.
+- The application does not process online payments. It displays an estimated fare, and payment arrangements are handled directly by the driver and passenger.
+- Fare estimates are based on a predefined table for supported stops. They do not account for live traffic, changing fuel prices, toll fees, or other real-time travel costs.
+- The fare calculator supports the listed stops between Batangas State University – Alangilan Campus and selected locations in Lipa, San Jose, and Batangas City. It does not calculate fares for every possible route.
+- The system does not include an in-app chat feature or push-notification service. Users must check the application for reservation updates.
+- Driver and student identification details are collected and validated for required fields, but the system does not independently authenticate documents with an issuing institution or government agency.
+- There is no separate administrator dashboard or manual administrator approval workflow for driver applications. A driver account is marked verified after the submitted profile passes the application's field validation.
+- Persistent data is stored in a JSON file on the machine running the Java server. It is not a cloud-hosted database with centralized administration, automated backups, or managed multi-server synchronization.
+- Login sessions are kept in server memory. Restarting the Java server ends active sessions, although the saved account, ride, and reservation data remain in the JSON file.
+- The project includes a test endpoint and a test page for demonstration. The test reset function replaces ride and reservation data; this testing functionality should be disabled or removed before public deployment.
+- The application requires Java JDK 17 or newer to compile and run the backend, and users must access the website through the running server rather than opening the HTML files directly.
+- The users cannot edit their personal information, such as the contact number, name, or email address once they created an account.
 
 ## Future Improvements
 
