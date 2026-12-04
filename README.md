@@ -80,20 +80,11 @@ These are the concepts the Java version of the project is designed to demonstrat
 
 ## Instructions for Running the Program
 
-**Current prototype (HTML, CSS, JavaScript)**
 
-1. Download the project: on the GitHub page tap **Code**, then **Download ZIP**, and unzip it.
-2. Open `sakaytayolandingpage.html` in a web browser (Chrome, Edge, Firefox, or Safari).
-3. Register as a passenger or a driver, or use the demo accounts defined in `sakaytayotest.js` (open `sakaytayotest.html` to load them).
-4. Log in. Passengers go to **Find a Ride**, and drivers go to the driver dashboard to post rides and approve requests.
 
-Data is saved in the browser, so the driver and passenger must use the same browser to see each other's rides.
-
-**Java version**
-(Add the compile and run steps here once the Java code is added, for example `javac` and `java` commands or how to run it in your IDE.)
 
 ## Sample Screenshots
-
+( sample ss dito)
 
 | Screen | Screenshot |
 |---|---|
@@ -115,8 +106,6 @@ Data is saved in the browser, so the driver and passenger must use the same brow
 
 ## Future Improvements
 
-- Finish the Java version and connect it to a database (see `SERVER-NOTES.md` for the planned server endpoints and the `users` table).
-- Add an admin page to approve drivers.
 - Add notifications and in-app chat between drivers and passengers.
 - Add live location and route maps.
 - Add online payment options such as e-wallets.
