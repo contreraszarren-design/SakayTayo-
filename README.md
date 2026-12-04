@@ -173,11 +173,16 @@ Saved data lives in `data/db.json`, and the server must be restarted for code ch
 
 | Screen | Screenshot |
 |---|---|
-| Landing page | `screenshots/landing-page.png` |
-| Passenger sign-up | `screenshots/passenger-signup.png` |
-| Driver verification | `screenshots/driver-verification.png` |
-| Find a ride with fare | `screenshots/find-a-ride.png` |
-| Driver dashboard | `screenshots/driver-dashboard.png` |
+| Landing page | <img width="1917" height="861" alt="image" src="https://github.com/user-attachments/assets/832b2481-8d48-43bf-b99e-827716b551d1" />
+ |
+| Passenger sign-up | <img width="1891" height="863" alt="image" src="https://github.com/user-attachments/assets/84c54be3-84f6-41d7-ae62-17a72ef1b1df" />
+ |
+| Driver verification | <img width="1895" height="865" alt="image" src="https://github.com/user-attachments/assets/4e5d8ee9-334f-4006-8fe0-3f2ae345a239" />
+ |
+| Find a ride with fare | <img width="1887" height="863" alt="image" src="https://github.com/user-attachments/assets/4d9ac2de-a28d-44fa-b213-1b463e88e485" />
+ |
+| Driver dashboard | <img width="1907" height="853" alt="image" src="https://github.com/user-attachments/assets/96b93a6a-d8c6-44d6-8bc0-35aad77282e0" />
+` |
 
 ## Known Limitations
 - The application does not provide real-time GPS tracking or a live map showing a vehicle's location.
