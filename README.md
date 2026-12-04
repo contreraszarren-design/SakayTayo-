@@ -114,6 +114,8 @@ These are the concepts the Java version of the project is designed to demonstrat
 
 ## Project Contributors
 
-- Asuar, Jhoe Maven C.
-- Contreras, Zarren E.
-- Maula, Asheara Jamelle
+| Contributor | Contribution |
+|---|---|
+| Asuar, Jhoe Maven C. | Built the SakayTayo! website and designed how its pages look. Wrote and organized the code behind the features, helped prepare the project documentation, and took part in setting up the README and the GitHub repository ([`@Maven-444`](https://github.com/Maven-444)/[commits](https://github.com/contreraszarren-design/SakayTayo-/commits?author=Maven-444)). |
+| Contreras, Zarren E. | Developed the website together with the team and shaped its overall design. Handled coding tasks, contributed to the written documentation, and helped prepare the README while keeping the repository organized on GitHub ([`@contreraszarren-design`](https://github.com/contreraszarren-design)/[commits](https://github.com/contreraszarren-design/SakayTayo-/commits?author=contreraszarren-design)). |
+| Maula, Asheara Jamelle | Helped create the website and worked on the design of its pages. Took part in writing the code, drafted and reviewed the documentation, and helped put together the README and the project repository ([`@Ashearaaa`](https://github.com/Ashearaaa)/[commits](https://github.com/contreraszarren-design/SakayTayo-/commits?author=Ashearaaa)). |
