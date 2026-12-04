@@ -126,6 +126,6 @@ Data is saved in the browser, so the driver and passenger must use the same brow
 
 ## Project Contributors
 
-- CONTRERAS, ZARREN E.
-- ASHEARA
-- MAVEN
+- Asuar, Jhoe Maven C.
+- Contreras, Zarren E.
+- Maula, Asheara Jamelle
