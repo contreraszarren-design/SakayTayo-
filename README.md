@@ -37,14 +37,13 @@ Campus Carpool Matching and Reservation System is intended for college students 
 The main features of the Campus Carpool Matching and Reservation System are:
 
 1. **Student Registration and Login** – Allows students to create accounts and securely access the website.
-2. **Student Profile Management** – Enables users to manage their personal information and transportation preferences.
-3. **Ride Posting/Finding** – Allows student drivers to post available rides with details such as departure location, destination, date, time, and available seats.
-4. **Carpool Matching** – Matches students based on similar routes, destinations, and travel schedules.
-5. **Ride Reservation** – Enables student passengers to search for available rides and reserve seats.
-6. **Available Seat Management** – Automatically updates the number of available seats after reservations or cancellations.
-7. **Cost-Sharing Calculator** – Estimates and divides transportation expenses among passengers.
-8. **Ride History** – Allows users to view their previous and upcoming carpool reservations.
-
+2. **Ride Posting/Finding** – Allows student drivers to post available rides with details such as departure location, destination, date, time, and available seats.
+3. **Carpool Matching** – Matches students based on similar routes, destinations, and travel schedules.
+4. **Ride Reservation** – Enables student passengers to search for available rides and reserve seats.
+5. **Available Seat Management** – Automatically updates the number of available seats after reservations or cancellations.
+6. **Cost-Sharing Calculator** – Estimates and divides transportation expenses among passengers.
+7. **Ride History** – Allows users to view their previous and upcoming carpool reservations.
+   
 ## Technologies Used
 
 | Technology | Use |
@@ -100,6 +99,7 @@ These are the concepts the Java version of the project is designed to demonstrat
 - The fare is an estimate from a fixed distance table, not from live traffic, fuel prices, or tolls.
 - Only Lipa, San Jose, and Batangas City are covered.
 - No in-app chat or notifications.
+- No student profile management. Users cannot edit their personal information or transportation preferences after signing up.
 - Driver license and student ID checks are not automatic, and there is no admin page for approving drivers.
 - Data is stored locally on one device, not in a shared online database.
 
