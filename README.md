@@ -131,7 +131,7 @@ Open **http://localhost:8080/sakaytayotest.html**. It provides a demo driver and
 | Role | Email | Password |
 |---|---|---|
 | Driver (Diego) | `diego.driver@gmail.com` | `TestDriver123` |
-| Passenger (Bianca) | `bianca.rider@gmail.com` | `TestRider123` |
+| Passenger (Zarren) | `contreraszarren@gmail.com` | `MAMAMOBLUERENE` |
 
 ### 6. Stop the server
 
@@ -169,7 +169,6 @@ java -cp "out;backend\lib\gson.jar" sakaytayo.Main
 
 Saved data lives in `data/db.json`, and the server must be restarted for code changes to take effect.
 ## Sample Screenshots
-( sample ss dito)
 
 | Screen | Screenshot |
 |---|---|
