@@ -44,3 +44,88 @@ The main features of the Campus Carpool Matching and Reservation System are:
 6. **Available Seat Management** – Automatically updates the number of available seats after reservations or cancellations.
 7. **Cost-Sharing Calculator** – Estimates and divides transportation expenses among passengers.
 8. **Ride History** – Allows users to view their previous and upcoming carpool reservations.
+
+## Technologies Used
+
+| Technology | Use |
+|---|---|
+| Java | Main application: classes, business rules, and the planned server (see Future Improvements) |
+| HTML, CSS | Pages and styling of the current working prototype |
+| JavaScript | Behavior of the current prototype (accounts, ride matching, reservations, cost sharing) |
+| Browser `localStorage` | Temporary data storage in the prototype |
+| Git and GitHub | Version control and project hosting |
+
+## Team Members and Roles
+
+| Member | Role |
+|---|---|
+| (Member 1 name) | Programming, Documentation |
+| (Member 2 name) | Programming, Documentation |
+| (Member 3 name) | Programming, Documentation |
+| (Member 4 name) | Programming, Documentation |
+
+## OOP Concepts Demonstrated
+
+These are the concepts the Java version of the project is designed to demonstrate.
+
+| OOP Concept | How It Is Used |
+|---|---|
+| Classes and Objects | User, Driver, Passenger, Ride, Reservation, RideMatcher, and FareCalculator. Each account, posted ride, and seat request is an object. |
+| Methods | Each class holds its own behavior, for example `Ride.seatsLeft()`, `Reservation.approve()`, `RideMatcher.score()`, and `FareCalculator.perRider()`. |
+| Encapsulation | Fields are private with getters and setters. A Ride's seats and passengers change only through methods that check the rules, so a ride is never over-booked. Passwords are stored only as hashes. |
+| Inheritance | Driver and Passenger extend the abstract class User and share its name, email, contact number, and password. |
+| Polymorphism | Driver and Passenger override `getRole()` and `getDashboardMenu()` so each role sees the right menu. |
+| Abstraction | User is abstract and cannot be created on its own. |
+| Exception Handling | Custom exceptions such as `InvalidLocationException` and `RideFullException`, and `try-catch` for number input and file reading. |
+| Arrays/Data Handling | Rides, users, and reservations are kept in `ArrayList` collections, and the service area is a fixed array of allowed places. |
+
+## Instructions for Running the Program
+
+**Current prototype (HTML, CSS, JavaScript)**
+
+1. Download the project: on the GitHub page tap **Code**, then **Download ZIP**, and unzip it.
+2. Open `sakaytayolandingpage.html` in a web browser (Chrome, Edge, Firefox, or Safari).
+3. Register as a passenger or a driver, or use the demo accounts defined in `sakaytayotest.js` (open `sakaytayotest.html` to load them).
+4. Log in. Passengers go to **Find a Ride**, and drivers go to the driver dashboard to post rides and approve requests.
+
+Data is saved in the browser, so the driver and passenger must use the same browser to see each other's rides.
+
+**Java version**
+(Add the compile and run steps here once the Java code is added, for example `javac` and `java` commands or how to run it in your IDE.)
+
+## Sample Screenshots
+
+
+| Screen | Screenshot |
+|---|---|
+| Landing page | `screenshots/landing-page.png` |
+| Passenger sign-up | `screenshots/passenger-signup.png` |
+| Driver verification | `screenshots/driver-verification.png` |
+| Find a ride with fare | `screenshots/find-a-ride.png` |
+| Driver dashboard | `screenshots/driver-dashboard.png` |
+
+## Known Limitations
+
+- No real-time GPS tracking or live map.
+- No online payment. The app only shows the fare to share, and riders pay the driver in person.
+- The fare is an estimate from a fixed distance table, not from live traffic, fuel prices, or tolls.
+- Only Lipa, San Jose, and Batangas City are covered.
+- No in-app chat or notifications.
+- Driver license and student ID checks are not automatic, and there is no admin page for approving drivers.
+- Data is stored locally on one device, not in a shared online database.
+
+## Future Improvements
+
+- Finish the Java version and connect it to a database (see `SERVER-NOTES.md` for the planned server endpoints and the `users` table).
+- Add an admin page to approve drivers.
+- Add notifications and in-app chat between drivers and passengers.
+- Add live location and route maps.
+- Add online payment options such as e-wallets.
+- Add more areas and campuses.
+- Add driver and passenger ratings for safety.
+
+## Project Contributors
+
+- CONTRERAS, ZARREN E.
+- ASHEARA
+- MAVEN
