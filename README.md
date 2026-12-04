@@ -57,12 +57,11 @@ The main features of the Campus Carpool Matching and Reservation System are:
 
 ## Team Members and Roles
 
-| Member | Role |
-|---|---|
-| Asuar, Jhoe Maven | Programming, Documentation |
-| Contreras, Zarren | Programming, Documentation |
-| Maula,Asheara Jamelle | Programming, Documentation |
-
+| Member | Role | GitHub |
+|---|---|---|
+| Asuar, Jhoe Maven C. | Website Development, Design, Programming, Documentation, README and Repository Management | [@Maven-444](https://github.com/Maven-444) |
+| Contreras, Zarren E. | Website Development, Design, Programming, Documentation, README and Repository Management | [@contreraszarren-design](https://github.com/contreraszarren-design) |
+| Maula, Asheara Jamelle | Website Development, Design, Programming, Documentation, README and Repository Management | [@Ashearaaa](https://github.com/Ashearaaa) |
 ## OOP Concepts Demonstrated
 
 These are the concepts the Java version of the project is designed to demonstrate.
