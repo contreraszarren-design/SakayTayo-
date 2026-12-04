@@ -130,8 +130,9 @@ Open **http://localhost:8080/sakaytayotest.html**. It provides a demo driver and
 
 | Role | Email | Password |
 |---|---|---|
-| Driver (Diego) | `diego.driver@gmail.com` | `TestDriver123` |
-| Passenger (Zarren) | `contreraszarren@gmail.com` | `MAMAMOBLUERENE` |
+| Driver (Maven Asuar) | `mavenasuar13@gmail.com` | `Trishaganda` |
+| Passenger (Zarren Contreras) | `contreraszarren@gmail.com` | `MAMAMOBLUERENE` |
+| Passenger (Maria Cantavieja) | `trishaasa49@gmail.com` | `Mavenpogi` |
 
 ### 6. Stop the server
 
