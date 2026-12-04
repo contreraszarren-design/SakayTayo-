@@ -78,9 +78,96 @@ These are the concepts the Java version of the project is designed to demonstrat
 
 ## Instructions for Running the Program
 
+SakayTayo! has a Java back end that serves the website, so the site must be opened through the running server. Double-clicking the HTML files will not work.
 
+### 1. Requirements
 
+- **Java JDK 17 or newer.** It must be the JDK, not just the JRE. Check with:
+  ```
+  java -version
+  javac -version
+  ```
+  Both should report version 17 or higher. If not, download Temurin (JDK 17 or 21) from https://adoptium.net.
+- **A web browser** such as Chrome, Edge, or Firefox.
+- Nothing else is needed: no Maven, no database, and no extra downloads. The Gson library is already included at `backend/lib/gson.jar`.
 
+### 2. Get the project
+
+1. Download the repository as a ZIP from GitHub (**Code > Download ZIP**), or clone it:
+   ```
+   git clone https://github.com/contreraszarren-design/SakayTayo-.git
+   ```
+2. **Extract the ZIP** to a normal folder. Do not run the project from inside the ZIP file.
+
+### 3. Start the server
+
+**Windows**
+1. Open the project folder.
+2. Double-click `run.bat`.
+
+**macOS / Linux**
+1. Open a terminal in the project folder.
+2. Run:
+   ```
+   sh run.sh
+   ```
+
+Either script compiles the Java code and starts the server. Wait until you see:
+
+```
+SakayTayo! is running. Open http://localhost:8080 in your browser.
+```
+
+Keep this window open while you use the website.
+
+### 4. Open the website
+
+Go to **http://localhost:8080** in your browser. On the landing page, click **I'm a passenger** or **I'm a driver** and sign up.
+
+### 5. Try it with ready-made accounts (optional)
+
+Open **http://localhost:8080/sakaytayotest.html**. It provides a demo driver and passenger with one pending seat request, so you can test the full flow without signing up.
+
+| Role | Email | Password |
+|---|---|---|
+| Driver (Diego) | `diego.driver@gmail.com` | `TestDriver123` |
+| Passenger (Bianca) | `bianca.rider@gmail.com` | `TestRider123` |
+
+### 6. Stop the server
+
+Press `Ctrl+C` in the terminal, or close the `run.bat` window. Saved accounts, rides, and reservations are kept, but everyone is logged out on the next start.
+
+### Running manually (alternative)
+
+Run these from the project folder if you prefer not to use the scripts.
+
+**macOS / Linux**
+```
+mkdir -p out
+javac -encoding UTF-8 -cp backend/lib/gson.jar -d out $(find backend/src -name "*.java")
+java -cp "out:backend/lib/gson.jar" sakaytayo.Main
+```
+
+**Windows (Command Prompt)**
+```
+mkdir out
+dir /s /b backend\src\*.java > sources.txt
+javac -encoding UTF-8 -cp backend\lib\gson.jar -d out @sources.txt
+java -cp "out;backend\lib\gson.jar" sakaytayo.Main
+```
+
+### Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| `javac` is not recognized | The JDK is not installed or not on your PATH. Install JDK 17 or newer, then reopen the terminal and check `javac -version`. |
+| "Compile failed" | Confirm the Java version is 17 or newer and that you extracted the ZIP first. |
+| Port 8080 is already in use | Start on another port, for example `java -cp "out:backend/lib/gson.jar" sakaytayo.Main 9090` (use `;` instead of `:` on Windows), then open http://localhost:9090. |
+| The page loads but nothing works, or shows errors | You probably opened the HTML file directly. Use `http://localhost:8080` instead. |
+| Want a clean start | Stop the server and delete `data/db.json`. It is recreated on the next run. |
+| Other devices on the same network | Open `http://<your-computer-IP>:8080` from the other device. Your firewall may need to allow Java. |
+
+Saved data lives in `data/db.json`, and the server must be restarted for code changes to take effect.
 ## Sample Screenshots
 ( sample ss dito)
 
@@ -108,11 +195,32 @@ These are the concepts the Java version of the project is designed to demonstrat
 
 ## Future Improvements
 
-- Add notifications and in-app chat between drivers and passengers.
-- Add live location and route maps.
-- Add online payment options such as e-wallets.
-- Add more areas and campuses.
-- Add driver and passenger ratings for safety.
+**Communication and safety**
+- Add notifications (in-app, email, or SMS) for reservation approvals, declines, and cancellations, and an in-app chat between drivers and passengers.
+- Add driver and passenger ratings and reviews, plus a report/block feature for safer carpooling.
+- Add an administrator dashboard to review and approve driver applications, replacing the current automatic field-validation check, with real verification of student IDs and driver's licenses.
+- Add an emergency contact and a "share my trip" option so friends or family can follow a ride.
+
+**Rides and routes**
+- Add live location tracking and route maps showing pickup points and the vehicle's position.
+- Add more campuses, areas, and stops beyond Alangilan, Lipa, San Jose, and Batangas City, with a fare table that can be updated from one place instead of two files.
+- Improve carpool matching with flexible pickup points, route-based matching, and recurring weekly rides for regular class schedules.
+- Add ride search filters such as date, time, price, and seats available.
+
+**Payments and fares**
+- Add online payment options such as GCash, Maya, and other e-wallets.
+- Make fare estimates account for fuel price changes, tolls, and traffic.
+
+**Accounts and usability**
+- Let users edit their profile (name, contact number, and email) after signing up, and add a "forgot password" option.
+- Add email or school-account verification at sign-up.
+- Build a mobile-friendly or mobile app version of the website.
+
+**Technical**
+- Move storage from a JSON file to a real database (such as MySQL or PostgreSQL) with backups.
+- Keep login sessions in a database so users stay logged in after a server restart.
+- Remove the test endpoint and test page before public deployment, and host the site online so it no longer has to run on one local machine.
+- Add automated tests for the ride, reservation, and fare logic.
 
 ## Project Contributors
 
