@@ -59,10 +59,9 @@ The main features of the Campus Carpool Matching and Reservation System are:
 
 | Member | Role |
 |---|---|
-| (Member 1 name) | Programming, Documentation |
-| (Member 2 name) | Programming, Documentation |
-| (Member 3 name) | Programming, Documentation |
-| (Member 4 name) | Programming, Documentation |
+| (Asuar, Jhoe Maven) | Programming, Documentation |
+| (Contreras, Zarren) | Programming, Documentation |
+| (Maula,Asheara Jamelle) | Programming, Documentation |
 
 ## OOP Concepts Demonstrated
 
